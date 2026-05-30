@@ -1,6 +1,5 @@
 # Customer Account Health Command Center
-### FlowPilot CRM — Internal Account Health Dashboard
-
+### FlowPilot CRM — Role-Based CSM/TAM Account Health Dashboard
 ---
 
 ## Purpose
@@ -9,12 +8,17 @@ A platform-agnostic account health dashboard built for Customer Success Managers
 
 Built as a static front-end app using plain HTML, CSS, and JavaScript — no frameworks, no backend, no external dependencies.
 
+## Portfolio Context
+
+This project was built as a Customer Success Manager and Technical Account Manager portfolio demo. It shows how account health, churn risk, adoption signals, technical risk, playbooks, and next-best actions can be brought together into one operational decision cockpit.
+
 ---
 
 ## Live Demo
 
-> **[Live Demo Placeholder]**
-> Open `index.html` directly in any modern browser, or deploy to GitHub Pages, Netlify, or Vercel. No build step required.
+[Open the Customer Account Health Command Center](https://iantheh.github.io/customer-account-health-command-center/)
+
+This live demo is hosted with GitHub Pages and uses fictional sample account data only.
 
 ---
 
@@ -28,7 +32,7 @@ This dashboard represents an internal account health command center used by Cust
 
 ## How to Use
 
-1. **Open `index.html`** in any modern browser — no install or server required.
+1. **Open the live demo:** [Customer Account Health Command Center](https://iantheh.github.io/customer-account-health-command-center/)
 2. **Toggle between CSM View and TAM View** in the header to switch scoring models and recommendations.
 3. **Read the alert bar** — red alerts are immediate action items; yellow alerts are watch items.
 4. **Use the filter bar** to narrow accounts by segment, lifecycle stage, tier, or health status.
@@ -41,6 +45,10 @@ This dashboard represents an internal account health command center used by Cust
 11. **Use the Risk Heatmap** at the bottom to spot accounts at the intersection of poor health and near-term renewal.
 12. **Click "Copy Summary"** to export a plain-text account snapshot for meeting prep or Slack.
 13. **Click "Reset Filters"** to return to the full portfolio view at any time.
+
+### Local Use
+
+To run the project locally, download or clone the repository and open `index.html` in any modern browser. No install, server, build step, or external dependency is required.
 
 ---
 
