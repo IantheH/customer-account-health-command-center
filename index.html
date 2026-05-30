@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Account Health Command Center | FlowPilot CRM</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app">
+
+    <header id="app-header">
+      <div class="header-left">
+        <div class="logo">
+          <div class="logo-icon">◈</div>
+          <div class="logo-text">
+            <div class="logo-product">FlowPilot CRM</div>
+            <div class="logo-subtitle">Account Health Command Center</div>
+          </div>
+        </div>
+      </div>
+      <div class="header-center">
+        <div class="role-toggle" id="role-toggle">
+          <button class="role-btn active" data-role="csm">CSM View</button>
+          <button class="role-btn" data-role="tam">TAM View</button>
+        </div>
+      </div>
+      <div class="header-right">
+        <span class="last-updated">Last updated: <span id="last-updated-time"></span></span>
+      </div>
+    </header>
+
+    <div id="kpi-row" class="kpi-row"></div>
+
+    <div id="alerts-container" class="alerts-container"></div>
+
+    <div class="filter-bar" id="filter-bar">
+      <div class="filters">
+        <div class="filter-group">
+          <label for="filter-segment">Segment</label>
+          <select id="filter-segment">
+            <option value="all">All Segments</option>
+            <option value="SMB">SMB</option>
+            <option value="Mid-Market">Mid-Market</option>
+            <option value="Enterprise">Enterprise</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="filter-stage">Lifecycle Stage</label>
+          <select id="filter-stage">
+            <option value="all">All Stages</option>
+            <option value="Onboarding">Onboarding</option>
+            <option value="Adoption">Adoption</option>
+            <option value="Renewal">Renewal</option>
+            <option value="Expansion">Expansion</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="filter-tier">Account Tier</label>
+          <select id="filter-tier">
+            <option value="all">All Tiers</option>
+            <option value="Tier 1">Tier 1 — Strategic</option>
+            <option value="Tier 2">Tier 2 — Growth</option>
+            <option value="Tier 3">Tier 3 — Scaled</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="filter-health">Health Status</label>
+          <select id="filter-health">
+            <option value="all">All Status</option>
+            <option value="Green">Green</option>
+            <option value="Yellow">Yellow</option>
+            <option value="Red">Red</option>
+          </select>
+        </div>
+      </div>
+      <div class="filter-actions">
+        <span id="results-count" class="results-count"></span>
+        <button id="reset-filters" class="btn-secondary">↺ Reset Filters</button>
+      </div>
+    </div>
+
+    <div id="content-area" class="content-area">
+      <div id="left-panel" class="left-panel">
+        <div id="table-container" class="table-container"></div>
+        <div id="heatmap-container" class="heatmap-container"></div>
+      </div>
+      <aside id="detail-panel" class="detail-panel hidden"></aside>
+    </div>
+
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
