@@ -10,7 +10,10 @@ Built as a static front-end app using plain HTML, CSS, and JavaScript — no fra
 
 ## Portfolio Context
 
-This project was built as a Customer Success and Technical Account Management portfolio experience.
+## Portfolio Context
+
+This project was built as a Customer Success and Technical Account Management portfolio experience. It shows how account health, churn risk, adoption signals, technical risk, playbooks, and next-best actions can be brought together into one operational decision cockpit.
+
 ---
 
 ## Live Demo
