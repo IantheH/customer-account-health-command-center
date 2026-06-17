@@ -378,3 +378,15 @@ All company names, account names, workflows, scores, ARR values, renewal dates, 
 No real customer data, confidential information, or proprietary client information is used or represented.
 
 FlowPilot CRM and all sample customer accounts are fictional organizations created solely for demonstration purposes.
+
+## Usage Notice
+
+© 2026 Ianthe Hernandez. All rights reserved.
+
+This repository is publicly available for portfolio review, recruiter evaluation, professional discussion, and demonstration purposes only.
+
+No permission is granted to copy, modify, adapt, redistribute, republish, commercialize, incorporate into another project, or present the content, structure, templates, or framework as your own.
+
+Written permission from Ianthe Hernandez is required for any reuse, modification, redistribution, publication, commercial use, or derivative work.
+
+Public access to this repository does not constitute permission to use the content, structure, templates, or framework.
